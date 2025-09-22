@@ -1,0 +1,1 @@
+This project is a set of recipes that link back and forth to a home page, for the purpose of honing the skills of creating webpages and linking them to others, including headings, bodies, paragraphs, pictures, ordered and unordered lists.
